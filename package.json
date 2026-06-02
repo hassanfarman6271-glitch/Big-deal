@@ -1,0 +1,12 @@
+{
+"name": "big-deal-bot",
+"version": "1.0.0",
+"description": "Render Discord Bot",
+"main": "index.js",
+"scripts": {
+"start": "node index.js"
+},
+"dependencies": {
+"discord.js": "^14.15.3"
+}
+}
